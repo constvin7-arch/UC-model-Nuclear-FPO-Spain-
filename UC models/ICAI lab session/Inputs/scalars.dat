@@ -1,0 +1,4 @@
+table pENSCost := 2000 ; #energy not supplied cost    [EUR/MW]
+table pRNSCost := 1000 ; #Reserve not supplied cost   [EUR/MW]
+table pCO2Cost := 20 ;  #CO2 emission cost [EUR / tCO2]
+table pCO2Cap := 100000000 ; #Global CO2 emission cap [tCO2]

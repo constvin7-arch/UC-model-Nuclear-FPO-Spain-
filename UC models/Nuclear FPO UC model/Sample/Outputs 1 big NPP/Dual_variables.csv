@@ -1,0 +1,508 @@
+constraint_name,index,dual_value
+eBalance,1,0.0
+eBalance,2,0.0
+eBalance,3,0.0
+eBalance,4,0.0
+eBalance,5,0.0
+eBalance,6,0.0
+eBalance,7,0.0
+eBalance,8,0.0
+eBalance,9,0.0
+eBalance,10,0.0
+eBalance,11,0.0
+eBalance,12,0.0
+eBalance,13,0.0
+eBalance,14,0.0
+eBalance,15,0.0
+eBalance,16,0.0
+eBalance,17,0.0
+eBalance,18,0.0
+eBalance,19,0.0
+eBalance,20,0.0
+eBalance,21,0.0
+eBalance,22,0.0
+eBalance,23,0.0
+eBalance,24,0.0
+eBalance,25,0.0
+eBalance,26,0.0
+eBalance,27,0.0
+eBalance,28,0.0
+eBalance,29,0.0
+eBalance,30,0.0
+eBalance,31,0.0
+eBalance,32,0.0
+eBalance,33,0.0
+eBalance,34,0.0
+eBalance,35,0.0
+eBalance,36,0.0
+eBalance,37,0.0
+eBalance,38,0.0
+eBalance,39,0.0
+eBalance,40,0.0
+eBalance,41,0.0
+eBalance,42,0.0
+eBalance,43,0.0
+eBalance,44,0.0
+eBalance,45,77.76008999999999
+eBalance,46,77.76008999999999
+eBalance,47,0.0
+eBalance,48,0.0
+eBalance,49,0.0
+eBalance,50,0.0
+eBalance,51,0.0
+eBalance,52,0.0
+eBalance,53,0.0
+eBalance,54,0.0
+eBalance,55,0.0
+eBalance,56,0.0
+eBalance,57,0.0
+eBalance,58,0.0
+eBalance,59,0.0
+eBalance,60,0.0
+eBalance,61,0.0
+eBalance,62,0.0
+eBalance,63,0.0
+eBalance,64,0.0
+eBalance,65,0.0
+eBalance,66,0.0
+eBalance,67,0.0
+eBalance,68,0.0
+eBalance,69,0.0
+eBalance,70,0.0
+eBalance,71,0.0
+eBalance,72,0.0
+eBalance,73,0.0
+eBalance,74,0.0
+eBalance,75,0.0
+eBalance,76,0.0
+eBalance,77,0.0
+eBalance,78,0.0
+eBalance,79,0.0
+eBalance,80,0.0
+eBalance,81,0.0
+eBalance,82,0.0
+eBalance,83,0.0
+eBalance,84,0.0
+eBalance,85,0.0
+eBalance,86,0.0
+eBalance,87,0.0
+eBalance,88,0.0
+eBalance,89,0.0
+eBalance,90,0.0
+eBalance,91,0.0
+eBalance,92,0.0
+eBalance,93,0.0
+eBalance,94,0.0
+eBalance,95,0.0
+eBalance,96,0.0
+eBalance,97,0.0
+eBalance,98,0.0
+eBalance,99,0.0
+eBalance,100,0.0
+eBalance,101,0.0
+eBalance,102,0.0
+eBalance,103,0.0
+eBalance,104,0.0
+eBalance,105,0.0
+eBalance,106,0.0
+eBalance,107,0.0
+eBalance,108,0.0
+eBalance,109,0.0
+eBalance,110,0.0
+eBalance,111,0.0
+eBalance,112,0.0
+eBalance,113,0.0
+eBalance,114,0.0
+eBalance,115,0.0
+eBalance,116,0.0
+eBalance,117,0.0
+eBalance,118,0.0
+eBalance,119,0.0
+eBalance,120,0.0
+eBalance,121,0.0
+eBalance,122,0.0
+eBalance,123,0.0
+eBalance,124,0.0
+eBalance,125,0.0
+eBalance,126,0.0
+eBalance,127,0.0
+eBalance,128,0.0
+eBalance,129,0.0
+eBalance,130,0.0
+eBalance,131,0.0
+eBalance,132,0.0
+eBalance,133,0.0
+eBalance,134,0.0
+eBalance,135,0.0
+eBalance,136,0.0
+eBalance,137,0.0
+eBalance,138,0.0
+eBalance,139,0.0
+eBalance,140,0.0
+eBalance,141,81.39169
+eBalance,142,81.39169
+eBalance,143,81.39169
+eBalance,144,0.0
+eBalance,145,0.0
+eBalance,146,0.0
+eBalance,147,0.0
+eBalance,148,0.0
+eBalance,149,0.0
+eBalance,150,0.0
+eBalance,151,0.0
+eBalance,152,79.14609
+eBalance,153,0.0
+eBalance,154,0.0
+eBalance,155,0.0
+eBalance,156,0.0
+eBalance,157,0.0
+eBalance,158,0.0
+eBalance,159,0.0
+eBalance,160,0.0
+eBalance,161,0.0
+eBalance,162,0.0
+eBalance,163,0.0
+eBalance,164,0.0
+eBalance,165,79.14609
+eBalance,166,0.0
+eBalance,167,0.0
+eBalance,168,0.0
+eBalance,169,0.0
+eBalance,170,0.0
+eBalance,171,0.0
+eBalance,172,0.0
+eBalance,173,0.0
+eBalance,174,0.0
+eBalance,175,0.0
+eBalance,176,0.0
+eBalance,177,0.0
+eBalance,178,0.0
+eBalance,179,0.0
+eBalance,180,0.0
+eBalance,181,0.0
+eBalance,182,0.0
+eBalance,183,0.0
+eBalance,184,0.0
+eBalance,185,0.0
+eBalance,186,0.0
+eBalance,187,0.0
+eBalance,188,0.0
+eBalance,189,0.0
+eBalance,190,0.0
+eBalance,191,0.0
+eBalance,192,0.0
+eBalance,193,0.0
+eBalance,194,0.0
+eBalance,195,0.0
+eBalance,196,0.0
+eBalance,197,0.0
+eBalance,198,0.0
+eBalance,199,0.0
+eBalance,200,0.0
+eBalance,201,0.0
+eBalance,202,0.0
+eBalance,203,0.0
+eBalance,204,0.0
+eBalance,205,0.0
+eBalance,206,0.0
+eBalance,207,0.0
+eBalance,208,0.0
+eBalance,209,0.0
+eBalance,210,0.0
+eBalance,211,0.0
+eBalance,212,0.0
+eBalance,213,0.0
+eBalance,214,0.0
+eBalance,215,0.0
+eBalance,216,0.0
+eBalance,217,0.0
+eBalance,218,0.0
+eBalance,219,0.0
+eBalance,220,0.0
+eBalance,221,0.0
+eBalance,222,0.0
+eBalance,223,0.0
+eBalance,224,0.0
+eBalance,225,0.0
+eBalance,226,0.0
+eBalance,227,0.0
+eBalance,228,0.0
+eBalance,229,0.0
+eBalance,230,0.0
+eBalance,231,0.0
+eBalance,232,0.0
+eBalance,233,0.0
+eBalance,234,0.0
+eBalance,235,0.0
+eBalance,236,0.0
+eBalance,237,0.0
+eBalance,238,0.0
+eBalance,239,0.0
+eBalance,240,0.0
+eBalance,241,0.0
+eBalance,242,0.0
+eBalance,243,0.0
+eBalance,244,0.0
+eBalance,245,0.0
+eBalance,246,0.0
+eBalance,247,0.0
+eBalance,248,0.0
+eBalance,249,0.0
+eBalance,250,0.0
+eBalance,251,0.0
+eBalance,252,0.0
+eBalance,253,0.0
+eBalance,254,0.0
+eBalance,255,0.0
+eBalance,256,0.0
+eBalance,257,0.0
+eBalance,258,0.0
+eBalance,259,0.0
+eBalance,260,0.0
+eBalance,261,0.0
+eBalance,262,0.0
+eBalance,263,0.0
+eBalance,264,0.0
+eBalance,265,0.0
+eBalance,266,0.0
+eBalance,267,0.0
+eBalance,268,0.0
+eBalance,269,0.0
+eBalance,270,0.0
+eBalance,271,0.0
+eBalance,272,0.0
+eBalance,273,0.0
+eBalance,274,0.0
+eBalance,275,0.0
+eBalance,276,0.0
+eBalance,277,0.0
+eBalance,278,0.0
+eBalance,279,0.0
+eBalance,280,0.0
+eBalance,281,0.0
+eBalance,282,0.0
+eBalance,283,0.0
+eBalance,284,0.0
+eBalance,285,0.0
+eBalance,286,0.0
+eBalance,287,0.0
+eBalance,288,0.0
+eBalance,289,0.0
+eBalance,290,0.0
+eBalance,291,0.0
+eBalance,292,0.0
+eBalance,293,0.0
+eBalance,294,0.0
+eBalance,295,0.0
+eBalance,296,0.0
+eBalance,297,0.0
+eBalance,298,0.0
+eBalance,299,0.0
+eBalance,300,0.0
+eBalance,301,0.0
+eBalance,302,0.0
+eBalance,303,0.0
+eBalance,304,0.0
+eBalance,305,0.0
+eBalance,306,0.0
+eBalance,307,0.0
+eBalance,308,0.0
+eBalance,309,76.95309
+eBalance,310,76.95309
+eBalance,311,0.0
+eBalance,312,0.0
+eBalance,313,0.0
+eBalance,314,0.0
+eBalance,315,0.0
+eBalance,316,0.0
+eBalance,317,0.0
+eBalance,318,0.0
+eBalance,319,0.0
+eBalance,320,0.0
+eBalance,321,0.0
+eBalance,322,0.0
+eBalance,323,0.0
+eBalance,324,0.0
+eBalance,325,0.0
+eBalance,326,0.0
+eBalance,327,0.0
+eBalance,328,0.0
+eBalance,329,0.0
+eBalance,330,0.0
+eBalance,331,0.0
+eBalance,332,0.0
+eBalance,333,0.0
+eBalance,334,0.0
+eBalance,335,0.0
+eBalance,336,0.0
+eEnergyReservoir,"('ABA1', 'w1')",0.0
+eEnergyReservoir,"('ABA1', 'w2')",0.0
+eEnergyReservoir,"('ABA2', 'w1')",0.0
+eEnergyReservoir,"('ABA2', 'w2')",0.0
+eEnergyReservoir,"('ACC1EBR', 'w1')",0.0
+eEnergyReservoir,"('ACC1EBR', 'w2')",0.0
+eEnergyReservoir,"('ACC2EBR', 'w1')",0.0
+eEnergyReservoir,"('ACC2EBR', 'w2')",0.0
+eEnergyReservoir,"('AGUG', 'w1')",0.0
+eEnergyReservoir,"('AGUG', 'w2')",0.0
+eEnergyReservoir,"('ARCH', 'w1')",0.0
+eEnergyReservoir,"('ARCH', 'w2')",0.0
+eEnergyReservoir,"('ASIAGU', 'w1')",0.0
+eEnergyReservoir,"('ASIAGU', 'w2')",0.0
+eEnergyReservoir,"('ASIDUE', 'w1')",0.0
+eEnergyReservoir,"('ASIDUE', 'w2')",0.0
+eEnergyReservoir,"('ASIEBR2', 'w1')",0.0
+eEnergyReservoir,"('ASIEBR2', 'w2')",0.0
+eEnergyReservoir,"('ASIEBRO', 'w1')",0.0
+eEnergyReservoir,"('ASIEBRO', 'w2')",0.0
+eEnergyReservoir,"('ASIJUCA', 'w1')",0.0
+eEnergyReservoir,"('ASIJUCA', 'w2')",0.0
+eEnergyReservoir,"('ASITAJ', 'w1')",0.0
+eEnergyReservoir,"('ASITAJ', 'w2')",0.0
+eEnergyReservoir,"('BERR1', 'w1')",0.0
+eEnergyReservoir,"('BERR1', 'w2')",0.0
+eEnergyReservoir,"('BERR2', 'w1')",0.0
+eEnergyReservoir,"('BERR2', 'w2')",0.0
+eEnergyReservoir,"('BOLI', 'w1')",0.0
+eEnergyReservoir,"('BOLI', 'w2')",0.0
+eEnergyReservoir,"('BTNR', 'w1')",0.0
+eEnergyReservoir,"('BTNR', 'w2')",0.0
+eEnergyReservoir,"('CTNJUC2', 'w1')",0.0
+eEnergyReservoir,"('CTNJUC2', 'w2')",0.0
+eEnergyReservoir,"('DUER', 'w1')",0.0
+eEnergyReservoir,"('DUER', 'w2')",0.0
+eEnergyReservoir,"('EBRA', 'w1')",0.0
+eEnergyReservoir,"('EBRA', 'w2')",0.0
+eEnergyReservoir,"('EBRERZ', 'w1')",0.0
+eEnergyReservoir,"('EBRERZ', 'w2')",0.0
+eEnergyReservoir,"('EBRFEN', 'w1')",0.0
+eEnergyReservoir,"('EBRFEN', 'w2')",0.0
+eEnergyReservoir,"('ECHO', 'w1')",0.0
+eEnergyReservoir,"('ECHO', 'w2')",0.0
+eEnergyReservoir,"('ETO1', 'w1')",0.0
+eEnergyReservoir,"('ETO1', 'w2')",0.0
+eEnergyReservoir,"('GDLQ', 'w1')",0.0
+eEnergyReservoir,"('GDLQ', 'w2')",0.0
+eEnergyReservoir,"('GDNA', 'w1')",0.0
+eEnergyReservoir,"('GDNA', 'w2')",0.0
+eEnergyReservoir,"('GNANDU', 'w1')",0.0
+eEnergyReservoir,"('GNANDU', 'w2')",0.0
+eEnergyReservoir,"('GNBRRS', 'w1')",0.0
+eEnergyReservoir,"('GNBRRS', 'w2')",0.0
+eEnergyReservoir,"('GNEBRO', 'w1')",0.0
+eEnergyReservoir,"('GNEBRO', 'w2')",0.0
+eEnergyReservoir,"('GNLOTZ', 'w1')",0.0
+eEnergyReservoir,"('GNLOTZ', 'w2')",0.0
+eEnergyReservoir,"('GNURT1', 'w1')",0.0
+eEnergyReservoir,"('GNURT1', 'w2')",0.0
+eEnergyReservoir,"('GNURT2', 'w1')",0.0
+eEnergyReservoir,"('GNURT2', 'w2')",0.0
+eEnergyReservoir,"('GUIG', 'w1')",0.0
+eEnergyReservoir,"('GUIG', 'w2')",0.0
+eEnergyReservoir,"('HCHI', 'w1')",0.0
+eEnergyReservoir,"('HCHI', 'w2')",0.0
+eEnergyReservoir,"('HMSROR1', 'w1')",0.0
+eEnergyReservoir,"('HMSROR1', 'w2')",0.0
+eEnergyReservoir,"('IPG', 'w1')",0.0
+eEnergyReservoir,"('IPG', 'w2')",0.0
+eEnergyReservoir,"('JUCA', 'w1')",0.0
+eEnergyReservoir,"('JUCA', 'w2')",0.0
+eEnergyReservoir,"('LAN1', 'w1')",0.0
+eEnergyReservoir,"('LAN1', 'w2')",0.0
+eEnergyReservoir,"('LAN2', 'w1')",0.0
+eEnergyReservoir,"('LAN2', 'w2')",0.0
+eEnergyReservoir,"('LBAT', 'w1')",0.0
+eEnergyReservoir,"('LBAT', 'w2')",0.0
+eEnergyReservoir,"('LLO1', 'w1')",0.0
+eEnergyReservoir,"('LLO1', 'w2')",0.0
+eEnergyReservoir,"('LLO2', 'w1')",0.0
+eEnergyReservoir,"('LLO2', 'w2')",0.0
+eEnergyReservoir,"('LLO3', 'w1')",0.0
+eEnergyReservoir,"('LLO3', 'w2')",0.0
+eEnergyReservoir,"('LMA1', 'w1')",0.0
+eEnergyReservoir,"('LMA1', 'w2')",0.0
+eEnergyReservoir,"('LMEJUCA', 'w1')",0.0
+eEnergyReservoir,"('LMEJUCA', 'w2')",0.0
+eEnergyReservoir,"('LMM1', 'w1')",0.0
+eEnergyReservoir,"('LMM1', 'w2')",0.0
+eEnergyReservoir,"('LMM2', 'w1')",0.0
+eEnergyReservoir,"('LMM2', 'w2')",0.0
+eEnergyReservoir,"('LNU1', 'w1')",0.0
+eEnergyReservoir,"('LNU1', 'w2')",0.0
+eEnergyReservoir,"('LNU2', 'w1')",0.0
+eEnergyReservoir,"('LNU2', 'w2')",0.0
+eEnergyReservoir,"('LORC', 'w1')",0.0
+eEnergyReservoir,"('LORC', 'w2')",0.0
+eEnergyReservoir,"('MLTG', 'w1')",0.0
+eEnergyReservoir,"('MLTG', 'w2')",0.0
+eEnergyReservoir,"('MOLIVIR', 'w1')",0.0
+eEnergyReservoir,"('MOLIVIR', 'w2')",0.0
+eEnergyReservoir,"('MUEL', 'w1')",0.0
+eEnergyReservoir,"('MUEL', 'w2')",0.0
+eEnergyReservoir,"('PZCPR', 'w1')",0.0
+eEnergyReservoir,"('PZCPR', 'w2')",0.0
+eEnergyReservoir,"('RDQ1', 'w1')",0.0
+eEnergyReservoir,"('RDQ1', 'w2')",0.0
+eEnergyReservoir,"('RDQ2', 'w1')",0.0
+eEnergyReservoir,"('RDQ2', 'w2')",0.0
+eEnergyReservoir,"('REPR', 'w1')",0.0
+eEnergyReservoir,"('REPR', 'w2')",0.0
+eEnergyReservoir,"('RESSECR', 'w1')",0.0
+eEnergyReservoir,"('RESSECR', 'w2')",0.0
+eEnergyReservoir,"('RMU1', 'w1')",0.0
+eEnergyReservoir,"('RMU1', 'w2')",0.0
+eEnergyReservoir,"('SAN1', 'w1')",0.0
+eEnergyReservoir,"('SAN1', 'w2')",0.0
+eEnergyReservoir,"('SBEU', 'w1')",0.0
+eEnergyReservoir,"('SBEU', 'w2')",0.0
+eEnergyReservoir,"('SFA1', 'w1')",0.0
+eEnergyReservoir,"('SFA1', 'w2')",0.0
+eEnergyReservoir,"('SFA2', 'w1')",0.0
+eEnergyReservoir,"('SFA2', 'w2')",0.0
+eEnergyReservoir,"('SIL', 'w1')",0.0
+eEnergyReservoir,"('SIL', 'w2')",0.0
+eEnergyReservoir,"('SLTG', 'w1')",0.0
+eEnergyReservoir,"('SLTG', 'w2')",0.0
+eEnergyReservoir,"('SOL2', 'w1')",0.0
+eEnergyReservoir,"('SOL2', 'w2')",0.0
+eEnergyReservoir,"('TAJO', 'w1')",0.0
+eEnergyReservoir,"('TAJO', 'w2')",0.0
+eEnergyReservoir,"('TEES', 'w1')",0.0
+eEnergyReservoir,"('TEES', 'w2')",0.0
+eEnergyReservoir,"('TERE', 'w1')",0.0
+eEnergyReservoir,"('TERE', 'w2')",0.0
+eEnergyReservoir,"('TJEG', 'w1')",0.0
+eEnergyReservoir,"('TJEG', 'w2')",0.0
+eEnergyReservoir,"('UFBG', 'w1')",0.0
+eEnergyReservoir,"('UFBG', 'w2')",0.0
+eEnergyReservoir,"('UFGC', 'w1')",0.0
+eEnergyReservoir,"('UFGC', 'w2')",0.0
+eEnergyReservoir,"('UFMI', 'w1')",0.0
+eEnergyReservoir,"('UFMI', 'w2')",0.0
+eEnergyReservoir,"('UFTA', 'w1')",0.0
+eEnergyReservoir,"('UFTA', 'w2')",0.0
+eEnergyReservoir,"('ULEA', 'w1')",0.0
+eEnergyReservoir,"('ULEA', 'w2')",0.0
+eEnergyReservoir,"('UPPTCHA', 'w1')",0.0
+eEnergyReservoir,"('UPPTCHA', 'w2')",0.0
+eEnergyReservoir,"('UPPTDIS', 'w1')",0.0
+eEnergyReservoir,"('UPPTDIS', 'w2')",0.0
+eEnergyReservoir,"('VIES', 'w1')",0.0
+eEnergyReservoir,"('VIES', 'w2')",0.0
+eEnergyReservoir,"('WMCHVNR', 'w1')",0.0
+eEnergyReservoir,"('WMCHVNR', 'w2')",0.0
+eEnergyReservoir,"('WMEBRO', 'w1')",0.0
+eEnergyReservoir,"('WMEBRO', 'w2')",0.0
+eEnergyReservoir,"('WMGRDZR', 'w1')",0.0
+eEnergyReservoir,"('WMGRDZR', 'w2')",0.0
+eEnergyReservoir,"('WMJUCA', 'w1')",0.0
+eEnergyReservoir,"('WMJUCA', 'w2')",0.0
+eEnergyReservoir,"('WMPGOMR', 'w1')",0.0
+eEnergyReservoir,"('WMPGOMR', 'w2')",0.0
+eEnergyReservoir,"('WMTRC2R', 'w1')",0.0
+eEnergyReservoir,"('WMTRC2R', 'w2')",0.0
+eEnergyReservoir,"('WMTRCDR', 'w1')",0.0
+eEnergyReservoir,"('WMTRCDR', 'w2')",0.0
+eEnergyReservoir,"('ZABU', 'w1')",0.0
+eEnergyReservoir,"('ZABU', 'w2')",0.0
+eCO2Cap,,0.0

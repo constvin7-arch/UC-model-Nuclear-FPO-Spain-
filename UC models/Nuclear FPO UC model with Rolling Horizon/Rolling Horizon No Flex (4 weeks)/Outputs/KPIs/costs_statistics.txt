@@ -1,0 +1,35 @@
+
+RNS Cost:
+  sum  : 1215502.5900
+  max  : 344193.8000
+  mean : 139.1372
+
+ENS Cost:
+  sum  : 676014.1000
+  max  : 511840.0000
+  mean : 77.3826
+
+CO2EmissionCost:
+  sum  : 265 134 956.7000
+  max  : 294072.0600
+  mean : 30349.6974
+
+CO2Emissions:
+  sum  : 3 739 436.7000
+  max  : 4219.7600
+  mean : 428.0491
+
+Operation cost:
+  sum  : 1 673 100 660.1100
+  max  : 1076219.3900
+  mean : 191517.9327
+  min  : 100083.6500
+
+Non-used renewable generation:
+  sum  : 3690285.0300
+  max  : 8068.6200
+  mean : 422.4227
+
+Share of non-used renewable generation:
+  max  : 0.4900
+  mean : 0.0167

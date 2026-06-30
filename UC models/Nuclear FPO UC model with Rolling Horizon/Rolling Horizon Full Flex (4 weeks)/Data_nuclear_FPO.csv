@@ -1,0 +1,4 @@
+psi,p_q_hat_g,p_TD_g,p_TU_g,p_kappa_g,p_theta_g,p_Tmin_FPO_ON_g,p_Tmin_FPO_OFF_g
+90%,0.1,1,4,0,0,6,12
+70%,0.3,3,9,0,0,24,72
+Parada,1.0,10,30,16500,0,120,168

@@ -1,0 +1,141 @@
+File: Fixed_LP_Dual_eBalance_w11_w12.csv
+  mean      : 10.542952
+  max       : 1077.197090
+  zero count: 327
+
+File: Fixed_LP_Dual_eBalance_w13_w14.csv
+  mean      : 6.675620
+  max       : 1000.000000
+  zero count: 331
+
+File: Fixed_LP_Dual_eBalance_w15_w16.csv
+  mean      : 2.976190
+  max       : 1000.000000
+  zero count: 335
+
+File: Fixed_LP_Dual_eBalance_w17_w18.csv
+  mean      : 8.928571
+  max       : 1000.000000
+  zero count: 333
+
+File: Fixed_LP_Dual_eBalance_w19_w20.csv
+  mean      : 23.909900
+  max       : 84.565540
+  zero count: 241
+
+File: Fixed_LP_Dual_eBalance_w1_w2.csv
+  mean      : 79.608699
+  max       : 99.647300
+  zero count: 30
+
+File: Fixed_LP_Dual_eBalance_w21_w22.csv
+  mean      : 37.369588
+  max       : 1087.267340
+  zero count: 236
+
+File: Fixed_LP_Dual_eBalance_w23_w24.csv
+  mean      : 33.275882
+  max       : 1094.120680
+  zero count: 244
+
+File: Fixed_LP_Dual_eBalance_w25_w26.csv
+  mean      : 67.713309
+  max       : 1092.085580
+  zero count: 109
+
+File: Fixed_LP_Dual_eBalance_w27_w28.csv
+  mean      : 53.390578
+  max       : 89.624620
+  zero count: 128
+
+File: Fixed_LP_Dual_eBalance_w29_w30.csv
+  mean      : 71.766468
+  max       : 87.817620
+  zero count: 57
+
+File: Fixed_LP_Dual_eBalance_w31_w32.csv
+  mean      : 84.328028
+  max       : 99.160840
+  zero count: 36
+
+File: Fixed_LP_Dual_eBalance_w33_w34.csv
+  mean      : 69.674565
+  max       : 100.985340
+  zero count: 93
+
+File: Fixed_LP_Dual_eBalance_w35_w36.csv
+  mean      : 85.344248
+  max       : 1101.165840
+  zero count: 59
+
+File: Fixed_LP_Dual_eBalance_w37_w38.csv
+  mean      : 82.398646
+  max       : 92.990440
+  zero count: 32
+
+File: Fixed_LP_Dual_eBalance_w39_w40.csv
+  mean      : 95.614545
+  max       : 1097.392400
+  zero count: 6
+
+File: Fixed_LP_Dual_eBalance_w3_w4.csv
+  mean      : 39.467063
+  max       : 82.647300
+  zero count: 171
+
+File: Fixed_LP_Dual_eBalance_w41_w42.csv
+  mean      : 94.325265
+  max       : 98.357300
+  zero count: 5
+
+File: Fixed_LP_Dual_eBalance_w43_w44.csv
+  mean      : 95.164093
+  max       : 103.620500
+  zero count: 6
+
+File: Fixed_LP_Dual_eBalance_w45_w46.csv
+  mean      : 97.941788
+  max       : 108.377230
+  zero count: 12
+
+File: Fixed_LP_Dual_eBalance_w47_w48.csv
+  mean      : 83.202695
+  max       : 113.344980
+  zero count: 81
+
+File: Fixed_LP_Dual_eBalance_w49_w50.csv
+  mean      : 102.244036
+  max       : 1105.573080
+  zero count: 27
+
+File: Fixed_LP_Dual_eBalance_w51_w52.csv
+  mean      : 96.738911
+  max       : 115.502880
+  zero count: 34
+
+File: Fixed_LP_Dual_eBalance_w5_w6.csv
+  mean      : 72.697770
+  max       : 84.827800
+  zero count: 39
+
+File: Fixed_LP_Dual_eBalance_w7_w8.csv
+  mean      : 36.862925
+  max       : 77.599700
+  zero count: 173
+
+File: Fixed_LP_Dual_eBalance_w9_w10.csv
+  mean      : 0.939950
+  max       : 79.968990
+  zero count: 332
+
+File: Fixed_LP_dual_variables_all_concat.csv
+  mean      : 58.965473
+  max       : 1105.573080
+  zero count: 3477
+
+========================================
+OVERALL (all files combined)
+========================================
+  mean      : 58.965473
+  max       : 1105.573080
+  zero count: 6954 / 17472
